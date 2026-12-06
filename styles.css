@@ -32,3 +32,5 @@ h1,h2{letter-spacing:-1px;font-weight:600}
 .path-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}.path-card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:28px;min-height:210px}.path-card span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);font-weight:800}.path-card h3{font-family:'Playfair Display',serif;font-size:28px;margin:12px 0 8px}.path-card p{color:var(--muted);line-height:1.6}.path-card a{font-weight:800;color:#211816;text-decoration:none}
 .photo-stack img,.hero-photo img{border-radius:34px}.eyebrow{letter-spacing:.18em;color:var(--rose)}
 @media(max-width:820px){.path-grid{grid-template-columns:1fr}.section{padding:68px 0}.hero{padding:64px 0}}
+
+.hero h1{color:#211816!important}.hero .eyebrow{color:#b76e79!important}.hero-photo{box-shadow:0 24px 60px rgba(60,38,30,.10)}
