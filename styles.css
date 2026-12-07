@@ -64,3 +64,6 @@ body{background:#fff}
 .slide-dots button{width:9px;height:9px;border-radius:50%;border:0;background:rgba(255,255,255,.55);cursor:pointer;padding:0}
 .slide-dots button.active{background:#fff}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-slideshow{max-height:520px}}
+.hero-video{position:relative;border-radius:36px;overflow:hidden;box-shadow:0 24px 60px rgba(60,38,30,.14);aspect-ratio:4/5;max-height:640px;background:#f3e4dc}
+.hero-video video{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:900px){.hero-video{max-height:520px}}
