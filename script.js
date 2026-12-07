@@ -8,3 +8,7 @@ document.querySelectorAll('[data-step-tabs]').forEach(tabs=>{const btns=tabs.que
 document.querySelectorAll('[data-guide]').forEach(b=>b.addEventListener('click',()=>{const m=document.querySelector('[data-guide-modal]');if(m){m.querySelector('[data-guide-title]').textContent=b.dataset.guide;m.classList.add('open')}}));document.querySelectorAll('[data-guide-modal]').forEach(m=>m.addEventListener('click',e=>{if(e.target===m||e.target.hasAttribute('data-close'))m.classList.remove('open')}));
 
 const bf=document.querySelector('[data-booking-form]');if(bf){bf.addEventListener('submit',e=>{e.preventDefault();const out=bf.querySelector('[data-booking-output]');const data=new FormData(bf);out.innerHTML='<strong>Preview request ready.</strong><br>'+data.get('name')+', your '+data.get('service')+' consultation request for '+data.get('date')+' is staged in this preview. Use the Maia appointment button to send the real request.';out.classList.remove('hidden')})}
+
+/* v8 hero slideshow */
+const heroShow=document.querySelector('[data-slideshow]');
+if(heroShow){const slides=[...heroShow.querySelectorAll('.slide')];const dots=[...heroShow.querySelectorAll('.slide-dots button')];let cur=0;const go=n=>{slides[cur].classList.remove('active');if(dots[cur])dots[cur].classList.remove('active');cur=(n+slides.length)%slides.length;slides[cur].classList.add('active');if(dots[cur])dots[cur].classList.add('active')};setInterval(()=>go(cur+1),4500);dots.forEach((d,n)=>d.addEventListener('click',()=>go(n)))}
